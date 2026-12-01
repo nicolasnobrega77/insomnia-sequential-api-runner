@@ -1,0 +1,13 @@
+{
+  "name": "insomnia-sequential-api-runner",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node tests/simulation.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
+

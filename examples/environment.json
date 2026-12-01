@@ -1,0 +1,9 @@
+{
+  "base_url": "http://localhost:3000",
+  "runner_total_iteracoes": 100,
+  "runner_reiniciar": true,
+  "runner_contador": 0,
+  "runner_resultados": "[]",
+  "runner_resumo": ""
+}
+
